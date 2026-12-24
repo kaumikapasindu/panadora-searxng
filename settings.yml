@@ -1,6 +1,9 @@
 
 use_default_settings: true
 
+server:
+  secret_key: "CHANGE_THIS_TO_A_RANDOM_SECRET_KEY_2026_PANADORA_8f4c9d2e7b6a1"
+
 search:
   formats:
     - html
